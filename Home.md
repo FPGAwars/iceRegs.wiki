@@ -27,7 +27,7 @@ The Registers store N-bits of information during a period of time. There are two
 
 (TODO: Picture)  
 
-## Draftr
+## Draft
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-00.png)
 
