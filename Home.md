@@ -3,6 +3,8 @@
 # Contents
 
 * [Introduction](#introduction)  
+* [Installation in Icestudio](#installation-in-icestudio)  
+  * [Quick Downloads](#quick-download)  
 
 # Introduction
 
