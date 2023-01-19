@@ -10,5 +10,22 @@ In this collection you will find **Registers** and **Shift registers**. Use thes
 
 TODO: Image
 
+# Installation in Icestudio  
+
+TODO
+
+### Quick Download:
+
+TODO
+
+# Registers
+
+The D Flip-Flops store 1-bit of information during a period of time. There are two main flavours: **System DFF** and **standard DFF**, with or without **reset input**
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-00.png)
+
+
+
+
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
