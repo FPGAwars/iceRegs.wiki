@@ -20,7 +20,11 @@ TODO
 
 # Registers
 
-The D Flip-Flops store 1-bit of information during a period of time. There are two main flavours: **System DFF** and **standard DFF**, with or without **reset input**
+The Registers store N-bits of information during a period of time. There are two main flavours: **System Registers** and **standard registers**, with or without **reset input**
+
+(TODO: Picture)  
+
+## Draftr
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-00.png)
 
