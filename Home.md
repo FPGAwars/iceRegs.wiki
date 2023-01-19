@@ -27,6 +27,12 @@ The Registers store N-bits of information during a period of time. There are two
 
 (TODO: Picture)  
 
+## TODO
+* svg icon for system-regs
+* svg icon for system-regs with reset
+* svg icon for standar-regs
+* svg icon for standar-regs with reset
+
 ## Draft
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-00.png)
