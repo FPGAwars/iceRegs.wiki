@@ -27,6 +27,8 @@ The Registers store N-bits of information during a period of time. There are two
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-00.png)  
 
+## System registers
+
 ## TODO
 
 
