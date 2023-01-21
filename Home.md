@@ -6,6 +6,7 @@
 * [Installation in Icestudio](#installation-in-icestudio)  
   * [Quick Downloads](#quick-download)  
 * [Registers](#registers)  
+  * [System registers](#system-registers)  
 
 # Introduction
 
