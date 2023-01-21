@@ -25,17 +25,14 @@ TODO
 
 The Registers store N-bits of information during a period of time. There are two main flavours: **System Registers** and **standard registers**, with or without **reset input**
 
-(TODO: Picture)  
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-00.png)  
 
 ## TODO
-* svg icon for system-regs
-* svg icon for system-regs with reset
-* svg icon for standar-regs
-* svg icon for standar-regs with reset
+
 
 ## Draft
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-00.png)
+
 
 
 
