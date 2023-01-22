@@ -89,7 +89,7 @@ always @(posedge clk)
   q <= d;
 ```
 
-It is a generic register with one parameter: N. Just changing this parameter is enough for creating a system register of a different size
+It is a **generic register** with one parameter: **N**. Just changing this parameter is enough for creating a system register of a different size
 
 ## Draft
 
