@@ -47,16 +47,18 @@ Where d is a N-bits data
 
 Because the System register captures data at cycle n and output it at cycle n+1, it its said that **it "Delays" the data 1 cycle**
 
+The system registers can be **implemented** in two diffent ways: Using DFF blocks or directly in Verilog 
+
 ### Implementation 1: DFFs
 
-An N-bits system register is implemented with N **DFFs** in **paralell**. As an example, let's examine the **2-bits Sys-reg**:
+An **N-bits system register** is implemented with N **DFFs** in **paralell**. As an example, let's examine the **2-bits Sys-reg**:
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-02.png)
 
-It is composed of two DFFs, one for the storing the least significant bit, **b0** and the other for the most significant bit, **b1**. 
+It is composed of **two DFFs**, one for the storing the least significant bit, **b0** and the other for the most significant bit, **b1**. 
 As it is a 2-bits register, there are **2 parameters**, one for each bit
 
-The block is called **sys-reg-dff-2-bits**. The *dff* means that this system registers is implemented using DFF blocks
+The block is called **sys-reg-dff-2-bits**. The *dff* means that this system registers is implemented using **DFF blocks**
 
 (picture)  
 
