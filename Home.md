@@ -52,7 +52,10 @@ An N-bits system register is implemented with N **DFFs** in **paralell**. As an 
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-02.png)
 
-As it is a 2-bits register, there are **2 parameters**, one for each bit: **b0**, the least significant bit and **b1**, the most significant one
+It is composed of two DFFs, one for the storing the least significant bit, **b0** and the other for the most significant bit, **b1**. 
+As it is a 2-bits register, there are **2 parameters**, one for each bit
+
+The block is called **sys-reg-dff-2-bits**. The *dff* means that this system registers is implemented using DFF blocks
 
 (picture)  
 
