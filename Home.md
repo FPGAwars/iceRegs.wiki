@@ -64,7 +64,7 @@ The block is called **sys-reg-dff-2-bits**. The *dff* means that this system reg
 
 All the N-bits system registers can be implemented in this way, but if we want them to be **initialized with a value different than zero**, it is difficult to use them, as **the initial value should be given in binary**. Imagine that we want a 32-bit register to store initially the value 0xFFFF. We have to assign to 1 their 32 parameters!
 
-Currently there is no way in Icestudio to generate inputs for the parameters, other than assigning individual values. Therefore, **this implementation is rarely used** (Just for educational purposes, for showing graphically how we can build registers)
+Currently there is **no way in Icestudio to generate inputs for the parameters**, other than assigning individual values. Therefore, **this implementation is rarely used** (Just for educational purposes, for showing graphically how we can build registers)
 
 ### Implementation 2: Verilog
 
