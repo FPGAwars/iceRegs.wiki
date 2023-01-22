@@ -60,7 +60,7 @@ As it is a 2-bits register, there are **2 parameters**, one for each bit
 
 The block is called **sys-reg-dff-2-bits**. The *dff* means that this system registers is implemented using **DFF blocks**
 
-(picture)  
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-03.png)  
 
 ## Draft
 
