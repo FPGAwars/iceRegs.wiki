@@ -69,6 +69,11 @@ Currently there is **no way in Icestudio to generate inputs for the parameters**
 
 ### Implementation 2: Verilog
 
+Although the system registers are composed of N DFFs, they can also be considered **fundamental components**: Units that store a single data. We use the register for building higher level components, like counters and so on
+
+They can be directly (and easily) be implemented in **Verilog**:
+
+(Picture)   
 
 
 ## Draft
