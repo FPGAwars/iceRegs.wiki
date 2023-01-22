@@ -46,10 +46,17 @@ Where d is a N-bits data
 
 Because the System register captures data at cycle n and output it at cycle n+1, it its said that **it "Delays" the data 1 cycle**
 
+### Implementation 1: DFFs
+
+An N-bits system register is implemented with N **DFFs** in **paralell**. As an example, let's examine the **2-bits Sys-reg**:
+
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-02.png)
+
+As it is a 2-bits register, there are **2 parameters**, one for each bit: **b0**, the least significant bit and **b1**, the most significant one
+
+(picture)  
 
 ## Draft
-
-
 
 
 ## TODO
