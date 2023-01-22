@@ -73,7 +73,7 @@ Although the system registers are composed of N DFFs, they can also be considere
 
 They can be directly (and easily) be implemented in **Verilog**:
 
-(Picture)   
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-04.png)  
 
 
 ## Draft
