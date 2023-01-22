@@ -91,6 +91,8 @@ always @(posedge clk)
 
 It is a **generic register** with one parameter: **N**. Just changing this parameter is enough for creating a system register of a different size
 
+### Example 1: xxxxxx
+
 ## Draft
 
 
