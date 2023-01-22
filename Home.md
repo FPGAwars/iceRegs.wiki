@@ -75,6 +75,21 @@ They can be directly (and easily) be implemented in **Verilog**:
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-04.png)  
 
+This is the verilog code:
+
+```verilog
+//-- Generic System register
+//-- Number of bits
+localparam N = 2;
+
+//-- Initial value
+reg [N-1:0] q = INI;
+
+always @(posedge clk)
+  q <= d;
+```
+
+It is a generic register with one parameter: N. Just changing this parameter is enough for creating a system register of a different size
 
 ## Draft
 
