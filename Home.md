@@ -109,8 +109,14 @@ The complete example also includes a **2-bit data LEDOSCOPE**, so that we can **
 It initially shows the sample 0 (value 2). When the button is pressed, it shows the sample 1 (value 1). If the botton is pressed again it will shown the sample 0 again 
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-07.png)  
+
+We see the final value in LEDs 0 and 1. As the data stream changes very fast (at the system clock rate of speed) we cannot see how the LEDs changes, so we only see the final value (1). But we can see the two values on the LEDs connected to the LEDOSCOPE (in pins D0 and D1)
  
 We can also use a **Logica analyzer** but it is easier with the LEDOSCOPE
+
+### Example 2: Stream of four 8-bit values
+
+TODO
 
 ## Draft
 
