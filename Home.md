@@ -11,6 +11,7 @@
     * [Implementation 2: Verilog](#implementation-2-verilog)  
     * [Example 1: Stream of two values](#example-1-stream-of-two-values)  
     * [Example 2: Stream of two values](#example-2-stream-of-four-8-bit-values)  
+  * [System registers with reset](#system-registers-with-reset)  
 
 # Introduction
 
