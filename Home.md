@@ -101,7 +101,7 @@ In this **chronogram** is shown the **data stream**. It initially (at cycle 0) h
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-05.png)  
 
-This circuit is implemeted using a **2-bit system register** with an **initial value** of 2. The input is connected to the constant 1, so that it will capture this new value in the next cycle
+This circuit is implemented using a **2-bit system register** with an **initial value** of 2. The input is connected to the constant 1, so that it will capture this new value in the next cycle
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-06.png)
 
@@ -117,13 +117,19 @@ We can also use a **Logica analyzer** but it is easier with the LEDOSCOPE
 
 ### Example 2: Stream of four 8-bit values
 
-A stream of four 8-bits values: 0x80, 0x20, 0x08 and 0x02 is generated. These values are written on the cycles 0 to 3. This is the **cronogram**:
+A stream of four 8-bits values: 0x80, 0x20, 0x08 and 0x02 is generated. These values are written on the cycles 0 to 3. This is the **chronogram**:
 
-(Picture)  
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-09.png)  
 
-These four values are captured by the LEDOSCOPE and displayed on the LEDs. Initillay the sample 0 (taken at cycle 0) is shown. When the button is pressed, the next sample is displayed. After the sample 3 it shows again the sample 0
+This circuit is implemented using three **8-bit system register** with the **initial values** of 0x80, 0x20 and 0x08. They are connected in cascade. The final stable value is implemented with a constant (0x02), that is connected to the system register on the left
+
+These four values are captured by the **LEDOSCOPE** and displayed on the LEDs. Initially the sample 0 (taken at cycle 0) is shown. When the button is pressed, the next sample is displayed. After the sample 3, it shows again the sample 0
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-08.png)  
+
+We see the final value in LEDs 0 to 7. As the data stream changes very fast (at the system clock rate of speed) we cannot see how the LEDs changes, so we only see the final value (0x02). But we can see the four values on the LEDs connected to the LEDOSCOPE (in pins from D0 to D3)
+ 
+We can also use a **Logica analyzer** but it is easier with the LEDOSCOPE
 
 TODO
 
