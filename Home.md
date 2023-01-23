@@ -9,6 +9,7 @@
   * [System registers](#system-registers)  
     * [Implementation 1: DFFs](#implementation-1-dffs)  
     * [Implementation 2: Verilog](#implementation-2-verilog)  
+    * [Example 1: Stream of two values](#example-1-stream-of-two-values)  
 
 # Introduction
 
