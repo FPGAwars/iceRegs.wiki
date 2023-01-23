@@ -26,7 +26,7 @@ TODO
 
 # Registers
 
-The Registers store N-bits of information during a period of time. There are two main flavours: **System Registers** and **standard registers**, with or without **reset input**
+The Registers **store** N-bits of information during a **period of time**. There are two main flavours: **System Registers** and **standard registers**, with or without **reset input**
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-00.png)  
 
