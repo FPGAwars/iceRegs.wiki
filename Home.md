@@ -117,6 +117,14 @@ We can also use a **Logica analyzer** but it is easier with the LEDOSCOPE
 
 ### Example 2: Stream of four 8-bit values
 
+A stream of four 8-bits values: 0x80, 0x20, 0x08 and 0x02 is generated. These values are written on the cycles 0 to 3. This is the **cronogram**:
+
+(Picture)  
+
+These four values are captured by the LEDOSCOPE and displayed on the LEDs. Initillay the sample 0 (taken at cycle 0) is shown. When the button is pressed, the next sample is displayed. After the sample 3 it shows again the sample 0
+
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-08.png)  
+
 TODO
 
 ## Draft
