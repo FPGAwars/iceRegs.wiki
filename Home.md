@@ -104,9 +104,13 @@ This circuit is implemeted using a **2-bit system register** with an **initial v
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-06.png)
 
-(Complete Circuit)  
- 
+The complete example also includes a **2-bit data LEDOSCOPE**, so that we can **capture the values** at cycles 0 and 1, and show them on the LEDs (one sample at a time)
 
+It initially shows the sample 0 (value 2). When the button is pressed, it shows the sample 1 (value 1). If the botton is pressed again it will shown the sample 0 again 
+
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-07.png)  
+ 
+We can also use a **Logica analyzer** but it is easier with the LEDOSCOPE
 
 ## Draft
 
