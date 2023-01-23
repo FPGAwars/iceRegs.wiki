@@ -96,11 +96,17 @@ It is a **generic register** with one parameter: **N**. Just changing this param
 
 In this example a **data stream** of **two values** is generated. The values are `2` and `1`, both can be represented with only 2-bits (values 10 and 01 in binary). The value 2 is generated at **cycle 0** and the value 1 at **cycle 1**
 
-(Chronogram of the stream)  
+In this **chronogram** is shown the **data stream**. It initially (at cycle 0) has the value of 2. In the next cycle it changes to 1 (and it remains unchaged until the circuit is reset)
 
-(Circuit)  
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-05.png)  
+
+This circuit is implemeted using a **2-bit system register** with an **initial value** of 2. The input is connected to the constant 1, so that it will capture this new value in the next cycle
+
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-06.png)
+
+(Complete Circuit)  
  
-(Logic analyzer output)
+
 
 ## Draft
 
