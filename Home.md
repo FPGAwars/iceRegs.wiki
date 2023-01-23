@@ -91,7 +91,15 @@ always @(posedge clk)
 
 It is a **generic register** with one parameter: **N**. Just changing this parameter is enough for creating a system register of a different size
 
-### Example 1: xxxxxx
+### Example 1: Stream of two values
+
+In this example a **data stream** of **two values** is generated. The values are `2` and `1`, both can be represented with only 2-bits (values 10 and 01 in binary). The value 2 is generated at **cycle 0** and the value 1 at **cycle 1**
+
+(Chronogram of the stream)  
+
+(Circuit)  
+ 
+(Logic analyzer output)
 
 ## Draft
 
