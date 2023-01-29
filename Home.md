@@ -148,14 +148,17 @@ This is the table that defines how this register works. The rst input has priori
 
 ### Implementation with blocks
 
-## Draft
-
-
-The system DFF with input reset is implemented with a system DFF and a 1-bit 2-1 Multiplexer. While the reset input (rst) is not active (0), the Sys-DFF is capturing the input data (d). When the reset input is active, the initial value is captured.
+The system register with input `reset` is implemented with a **system register** and a **N-bit 2-1 Multiplexer**. While the reset input (rst) is not active (0), the Sys-Reg is capturing the input data (d). When the reset input is active, the initial value is captured.
 
 Notice that the priority is on the `rst` pin, as it is used for selecting the multiplexer. No matter what value is in d if the rst input is 1
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-06.png)
+This is the implementation of a **2-bits System register**
+
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-11.png)  
+
+## Draft
+
+
 
 
 
