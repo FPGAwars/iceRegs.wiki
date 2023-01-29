@@ -136,13 +136,12 @@ We can also use a **Logica analyzer** but it is easier with the LEDOSCOPE
 
 The **System register with reset** (Sys-Reg-rst) works exactly the same as the Sys-Reg: it captures the input data on **every clock cycle**. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
 
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-10.png)  
 
 TODO
 
 ## Draft
 
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-05.png)
 
 ## TODO
 
