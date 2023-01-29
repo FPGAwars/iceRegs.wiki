@@ -188,6 +188,8 @@ begin
 end
 ```
 
+Notice the `N` parameter. This implementation correspond to a **generic system register with reset**. Change this vale to increase/decrease the number of bits
+
 ## Draft
 
 
