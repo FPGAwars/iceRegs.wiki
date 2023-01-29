@@ -192,7 +192,7 @@ Notice the `N` parameter. This implementation correspond to a **generic system r
 
 ## Draft
 
-
+* Ejemplo: Pensar un ejemplo (con LEDOscopio)
 
 
 
