@@ -156,6 +156,37 @@ This is the implementation of a **2-bits System register** with reset:
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-11.png)  
 
+### Verilog implementation
+
+The system register with reset can be implemented directly in **verilog** as follows:
+
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-12.png)  
+
+This is the verilog code:
+
+```verilog
+//-- Generic System register
+//-- with reset
+//-- Number of bits
+localparam N = 2;
+
+//-- Initial value
+reg [N-1:0] q = INI;
+
+always @(posedge clk)
+begin
+
+  //-- Reset: Capture the initial
+  //-- value
+  if (rst == 1'b1)
+    q <= INI;
+    
+  //-- No reset: Capture the input
+  else
+    q <= d;
+end
+```
+
 ## Draft
 
 
