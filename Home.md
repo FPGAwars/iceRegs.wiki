@@ -134,11 +134,13 @@ We can also use a **Logica analyzer** but it is easier with the LEDOSCOPE
 
 ## System registers with reset
 
+The **System register with reset** (Sys-Reg-rst) works exactly the same as the Sys-Reg: it captures the input data on **every clock cycle**. But it includes the `rst` input for setting the register to its initial value (The one set in their Init top parameter)
+
+
 TODO
 
 ## Draft
 
-The **System D Flip-flop with reset** (Sys-DFF-rst) works exactly the same as the Sys-DFF: it captures the input data on **every clock cycle**. But it includes the `rst` input (with priority over d) for setting the DFF to its initial value (The one set in their Init top parameter)
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-05.png)
 
