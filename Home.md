@@ -152,7 +152,7 @@ The system register with input `reset` is implemented with a **system register**
 
 Notice that the priority is on the `rst` pin, as it is used for selecting the multiplexer. No matter what value is in d if the rst input is 1
 
-This is the implementation of a **2-bits System register**
+This is the implementation of a **2-bits System register** with reset:
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-11.png)  
 
