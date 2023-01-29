@@ -145,7 +145,7 @@ This is the table that defines how this register works. The rst input has priori
 |  0  |  d          |    d               |
 |  1  |  d          | Initial value      |
 
-### Implementation
+### Implementation with blocks
 
 ## Draft
 
