@@ -36,7 +36,7 @@ The Registers **store** N-bits of information during a **period of time**. There
 
 ## System registers
 
-The **system register** (Sys-Reg) captures the **N-bits input data** on **every clock cycle**. Therefore, this is is a component that is all the time reading information, at the system clock frecuency (very fast)
+The **system register** (Sys-Reg) captures the **N-bits input data** on **every clock cycle**. Therefore, this component is all the time reading information, at the system clock frecuency (very fast)
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-01.png)
 
