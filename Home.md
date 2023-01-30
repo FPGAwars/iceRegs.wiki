@@ -190,6 +190,10 @@ end
 
 Notice the `N` parameter. This implementation correspond to a **generic system register with reset**. Change this vale to increase/decrease the number of bits
 
+### Example 3: Stream of two 8-bit values with reset
+
+
+
 ## Draft
 
 * Ejemplo: Pensar un ejemplo (con LEDOscopio)
