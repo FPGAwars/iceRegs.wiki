@@ -192,13 +192,9 @@ Notice the `N` parameter. This implementation correspond to a **generic system r
 
 ### Example 3: Stream of two 8-bit values with reset
 
-
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-13.png)  
 
 ## Draft
-
-* Ejemplo: Pensar un ejemplo (con LEDOscopio)
-
-
 
 
 ## TODO
