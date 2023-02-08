@@ -193,6 +193,16 @@ Notice the `N` parameter. This implementation correspond to a **generic system r
 
 ### Example 3: Stream of two 8-bit values with reset
 
+If we connect an 8-bit constant (0xAA) to the input of a system register (with an initial value of 0x55), what we get is a sequence of two values: 0x55 and 0xAA
+
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-14.png)  
+
+But now, if we use a **system register with reset**, and we **activate** its reset input in **cycle 1**, the result is that this sequence is **repeated** in the next cycle:
+
+(Picture)   
+
+
+TODO
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-13.png)  
 
 ## Draft
