@@ -210,14 +210,10 @@ This is the example circuit:
 
 The standard Register has **two inputs**: `data` (d) and `load`. It only captures the input when `load` is active (1). If `load` is 0, the input is ignored and the register does not change its value
 
-(Picture)  
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-16.png)  
 
 
 ## Draft
-
-
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-09.png)
 
 Its behaviour is described on this table:
 
