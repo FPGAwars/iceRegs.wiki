@@ -229,7 +229,7 @@ A Register with the **load input connected to the 1 constant** it is equivalent 
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-17.png)
 
-### Implementation
+### Implementation 1: Blocks
 
 ## Draft
 
