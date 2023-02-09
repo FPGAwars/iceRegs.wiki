@@ -14,7 +14,8 @@
   * [System registers with reset](#system-registers-with-reset)  
     * [Implementation with blocks](#implementation-with-blocks)  
     * [Verilog implementation](#verilog-implementation)  
-    * [Example 3: Strean of two 8-bit values with reset](#example-3-stream-of-two-8-bit-values-with-reset)  
+* [Registers with load input](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input)
+
 
 # Introduction
 
