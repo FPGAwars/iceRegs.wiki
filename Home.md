@@ -227,9 +227,11 @@ The pulse symbol on the `load` input means that the Register will capture one da
 
 A Register with the **load input connected to the 1 constant** it is equivalent to a **System register** (Sys-Reg): It will capture the input on every system clock cycle
 
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-17.png)
+
 ## Draft
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-10.png)
+
 
 
 -------
