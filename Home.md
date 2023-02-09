@@ -205,6 +205,8 @@ This is the example circuit:
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-13.png)  
 
+## Registers with load input
+
 
 ## TODO
 
