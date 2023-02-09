@@ -201,11 +201,9 @@ But now, if we use a **system register with reset**, and we **activate** its res
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-15.png)  
 
+This is the example circuit:
 
-TODO
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-13.png)  
-
-## Draft
 
 
 ## TODO
