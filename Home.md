@@ -14,7 +14,7 @@
   * [System registers with reset](#system-registers-with-reset)  
     * [Implementation with blocks](#implementation-with-blocks)  
     * [Verilog implementation](#verilog-implementation)  
-* [Registers with load input](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input)
+  * [Registers with load input](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input)  
 
 
 # Introduction
