@@ -229,8 +229,36 @@ A Register with the **load input connected to the 1 constant** it is equivalent 
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-17.png)
 
+### Implementation
+
 ## Draft
 
+
+
+The **DFF** is implemented with a system DFF and a **1-bit 2-1 Multiplexer**. While the `load` input (rst) is not active (0), the Sys-DFF is capturing its own value (curr_bit), so there is no change. When `load` is 1, the input data is captured.
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-11.png)
+
+The **DFF-verilog** is exactly the same than the DFF but implemented directly in **verilog**:
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-12.png)
+
+This is the verilog code:
+
+```verilog
+//-- Initial value
+reg q = INI;
+
+always @(posedge clk)
+begin
+ 
+ //-- When load is active
+ //-- the input data is captured
+ if (load == 1'b1)
+   q <= d;
+ 
+end
+```
 
 
 
