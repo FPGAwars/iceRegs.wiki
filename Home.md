@@ -15,6 +15,7 @@
     * [Implementation with blocks](#implementation-with-blocks)  
     * [Verilog implementation](#verilog-implementation)  
   * [Registers with load input](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input)  
+    * [Implementation 1: Blocks](#implementation-1-blocks)  
 
 
 # Introduction
