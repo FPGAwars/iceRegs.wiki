@@ -208,8 +208,35 @@ This is the example circuit:
 
 ## Registers with load input
 
+The standard Register has **two inputs**: `data` (d) and `load`. It only captures the input when `load` is active (1). If `load` is 0, the input is ignored and the register does not change its value
 
-## TODO
+(Picture)  
+
+
+## Draft
+
+
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-09.png)
+
+Its behaviour is described on this table:
+
+| load | d | output (next cycle) | Description |
+|------|---|---------------------|-------------|
+| 0    | 0 |  No change          | The DFF does not change its value |
+| 0    | 1 |  No change          | The DFF does not change its value |
+| 1    | 0 |  0                  | The value 0 is captured |
+| 1    | 1 |  1                  | The value 1 is captured |
+
+Notice that the DFF behaves as a Sys-DFF when `load` is 1. 
+
+The sys-DFF let's us to store information only for one cycle. In the next cycle a new value will be captured (the sys-DFF is capturing all the time). With the DFF we can retain the information all the time we want. It only changes when `load`is 1
+
+The pulse symbol on the `load` input means that the DFF will capture one data per 1-cycle pulse. If you apply a 2-cycles pulse, the DFF will perform two consecutives captures (on two consecutive cycles)
+
+A DFF with the **load input connected to the 1 constant** it is equivalent to a **System Flip-Flop** (Sys-DFF): It will capture the input on every system clock cycle
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-10.png)
 
 
 -------
