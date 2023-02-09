@@ -212,25 +212,22 @@ The standard Register has **two inputs**: `data` (d) and `load`. It only capture
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-16.png)  
 
-
-## Draft
-
 Its behaviour is described on this table:
 
-| load | d | output (next cycle) | Description |
-|------|---|---------------------|-------------|
-| 0    | 0 |  No change          | The DFF does not change its value |
-| 0    | 1 |  No change          | The DFF does not change its value |
-| 1    | 0 |  0                  | The value 0 is captured |
-| 1    | 1 |  1                  | The value 1 is captured |
+| load | d    | output (next cycle) | Description |
+|------|------|---------------------|-------------|
+| 0    | data |  No change          | The Register does not change its value |
+| 1    | data |  data               | The data is captured |
 
-Notice that the DFF behaves as a Sys-DFF when `load` is 1. 
+Notice that the Register behaves as a System register when `load` is 1. 
 
-The sys-DFF let's us to store information only for one cycle. In the next cycle a new value will be captured (the sys-DFF is capturing all the time). With the DFF we can retain the information all the time we want. It only changes when `load`is 1
+The system Register let's us to store information only for one cycle. In the next cycle a new value will be captured (the sys-reg is capturing all the time). With the standard register we can retain the information all the time we want. It only changes when `load` is 1
 
-The pulse symbol on the `load` input means that the DFF will capture one data per 1-cycle pulse. If you apply a 2-cycles pulse, the DFF will perform two consecutives captures (on two consecutive cycles)
+The pulse symbol on the `load` input means that the Register will capture one data per 1-cycle pulse. If you apply a 2-cycles pulse, the DFF will perform two consecutives captures (on two consecutive cycles)
 
-A DFF with the **load input connected to the 1 constant** it is equivalent to a **System Flip-Flop** (Sys-DFF): It will capture the input on every system clock cycle
+A Register with the **load input connected to the 1 constant** it is equivalent to a **System register** (Sys-Reg): It will capture the input on every system clock cycle
+
+## Draft
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-10.png)
 
