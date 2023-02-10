@@ -243,26 +243,28 @@ Although the system registers are composed of N DFFs, they can also be considere
 
 The register with `load` input can be directly (and easily) implemented in Verilog:
 
-## Draft
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-12.png)
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-19.png)  
 
 This is the verilog code:
 
 ```verilog
+//-- Generic register
+//-- Number of bits
+localparam N = 8;
+
 //-- Initial value
-reg q = INI;
+reg [N-1:0] q = INI;
 
 always @(posedge clk)
-begin
- 
- //-- When load is active
- //-- the input data is captured
- if (load == 1'b1)
-   q <= d;
- 
-end
+
+  //-- The value is load only if  
+  //-- load is 1
+  if (load == 1'b1)
+    q <= d;
 ```
+
+## Draft
+
 
 
 
