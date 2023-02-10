@@ -232,11 +232,13 @@ A Register with the **load input connected to the 1 constant** it is equivalent 
 
 ### Implementation 1: Blocks
 
+The N-bit **Register** is implemented with an N-bit system register and an **N-bit 2-1 Multiplexer**. While the `load` input (rst) is not active (0), the Sys-Reg is capturing its own value, so there is no change. When `load` is 1, the input data is captured.
+
 ## Draft
 
 
 
-The **DFF** is implemented with a system DFF and a **1-bit 2-1 Multiplexer**. While the `load` input (rst) is not active (0), the Sys-DFF is capturing its own value (curr_bit), so there is no change. When `load` is 1, the input data is captured.
+
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-11.png)
 
