@@ -239,11 +239,11 @@ The N-bit **Register** is implemented with an N-bit system register and an **N-b
 
 ### Implementation 2: Verilog
 
+Although the system registers are composed of N DFFs, they can also be considered fundamental components: Units that store a single data. We use the register for building higher level components, like counters and so on
 
+The register with `load` input can be directly (and easily) implemented in Verilog:
 
 ## Draft
-
-The **DFF-verilog** is exactly the same than the DFF but implemented directly in **verilog**:
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-12.png)
 
