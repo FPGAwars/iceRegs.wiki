@@ -17,6 +17,7 @@
   * [Registers with load input](https://github.com/FPGAwars/iceRegs/wiki#registers-with-load-input)  
     * [Implementation 1: Blocks](#implementation-1-blocks)  
     * [Implementation 2: Verilog](#implementation-2-verilog-1)  
+    * [Example 4: Showing information on the LEDs](#example-4-showing-information-on-the-leds)  
 
 
 # Introduction
