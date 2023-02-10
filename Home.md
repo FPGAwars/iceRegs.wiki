@@ -270,6 +270,8 @@ This is the classic example of displaying a number on the LEDs. Initially, the v
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-20.png)  
 
+## Registers with reset and load input
+
 ## Draft
 
 
