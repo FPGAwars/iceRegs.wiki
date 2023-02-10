@@ -268,10 +268,9 @@ always @(posedge clk)
 
 This is the classic example of displaying a number on the LEDs. Initially, the value 0xAA is shown. When the SW1 button is pressed, the register captures a 0x55, and the value is shown on the LEDs
 
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-20.png)  
 
 ## Draft
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-13.png)
 
 
 -------
