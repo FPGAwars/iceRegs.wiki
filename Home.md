@@ -22,6 +22,7 @@
   * [Registers with reset and load input](#registers-with-reset-and-load-input)  
     * [Implementation 1: Blocks](#implementation-1-blocks-1)  
     * [Implementation 2: Verilog](#implementation-2-verilog-2)  
+    * [Example 5: Showing information on the LEDs](#example-5-showing-information-on-the-leds)  
 
 
 # Introduction
