@@ -297,31 +297,38 @@ The **Reg-rst** is implemented with a **system register with reset** (sys-reg-rs
 
 The register with reset and `load` input can be directly (and easily) implemented in Verilog:
 
-
-
-## Draft
-
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-16.png)
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-23.png)  
 
 This is the verilog code:
 
 ```verilog
+//-- Generic register with reset
+//-- Number of bits
+localparam N = 8;
+
 //-- Initial value
-reg q = INI;
+reg [N-1:0] q = INI;
 
 always @(posedge clk)
 begin
- 
- //-- Priority for rst
- if (rst == 1'b1)
-   q <=INI;
-   
- //-- Load input data
- else if (load == 1'b1)
-   q <= d;
- 
+
+  //-- Reset has the priority
+  if (rst == 1'b1)
+    q <= INI;
+    
+  else
+    //-- The value is load only if  
+    //-- load is 1
+    if (load == 1'b1)
+      q <= d;
+
+  //-- In any other case the reg
+  //-- keeps its value
 end
 ```
+
+
+## Draft
 
 
 -------
