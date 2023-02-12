@@ -332,12 +332,12 @@ end
 
 This is the classic example of displaying a number on the LEDs. Initially, the value 0xAA is shown. When the `SW1` button is pressed, the register captures a 0x55, and the value is shown on the LEDs. If the `SW2` is pressed, the register is reset and its initial value (0xAA) is displayed again
 
-
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-24.png)  
 
 
 ## Draft
 
-![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-20.png)  
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
