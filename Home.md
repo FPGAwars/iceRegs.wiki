@@ -289,7 +289,7 @@ This is the table that defines how this register works. The `rst` input has prio
 
 ### Implementation 1: Blocks
 
-The **Reg-rst** is implemented with a system register with reset (sys-reg-rst) and a **N-bit 2-1 Multiplexer**. While the `load` input is not active (0), the Sys-Reg-rst is capturing its own value, so there is no change. When `load` is 1, the input data is captured. When the `rst` input is set to 1, the register changes to its initial value. The `rst` has priority over load
+The **Reg-rst** is implemented with a **system register with reset** (sys-reg-rst) and a **N-bit 2-1 Multiplexer**. While the `load` input is not active (0), the Sys-Reg-rst is capturing its own value, so there is no change. When `load` is 1, the input data is captured. When the `rst` input is set to 1, the register changes to its initial value. The `rst` has priority over load
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-22.png)  
 
