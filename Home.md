@@ -293,9 +293,13 @@ The **Reg-rst** is implemented with a **system register with reset** (sys-reg-rs
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-22.png)  
 
-## Draft
+### Implementation 2: Verilog
 
-The **DFF-rst-verilog** is exactly the same than the DFF-rst but implemented directly in **verilog**:
+The register with reset and `load` input can be directly (and easily) implemented in Verilog:
+
+
+
+## Draft
 
 ![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-16.png)
 
