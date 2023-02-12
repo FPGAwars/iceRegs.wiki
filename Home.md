@@ -276,19 +276,21 @@ This is the classic example of displaying a number on the LEDs. Initially, the v
 
 The **Register with reset and load** (Reg-rst) works exactly the same as the Register with load, but it includes the `rst` input (with priority over load) for setting the register to its initial value
 
-## Draft
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-21.png)  
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-14.png)
-
-This is the table that defines how this Flip-Flop works. The `rst` input has priority over the `load` input. When rst is 1, the output is always the initial value
+This is the table that defines how this register works. The `rst` input has priority over the `load` input. When rst is 1, the output is always the initial value
 
 | rst | load | d (cycle n) | output (cycle n+1) | 
 |-----|------|-------------|--------------------|
-|  0  |  0   |  0          |    no change       |
-|  0  |  0   |  1          |    no change       |
-|  0  |  1   |  0          |    0               |
-|  0  |  1   |  1          |    1               |
+|  0  |  0   |  data       |    no change       |
+|  0  |  1   |  data       |    data            |
 |  1  |  x   |  x          |    Initial value   |
+
+
+## Draft
+
+
+
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
