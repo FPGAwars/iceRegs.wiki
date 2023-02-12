@@ -286,10 +286,40 @@ This is the table that defines how this register works. The `rst` input has prio
 |  0  |  1   |  data       |    data            |
 |  1  |  x   |  x          |    Initial value   |
 
+### Implementation
+
 
 ## Draft
 
 
+
+The **DFF-rst** is implemented with a system DFF-rst and a **1-bit 2-1 Multiplexer**. While the `load` input is not active (0), the Sys-DFF-rst is capturing its own value (curr_bit), so there is no change. When `load` is 1, the input data is captured. When the `rst` input is set to 1, the Flip-flop changes to its initial value. The `rst` has priority over load
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-15.png)
+
+The **DFF-rst-verilog** is exactly the same than the DFF-rst but implemented directly in **verilog**:
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/dff-16.png)
+
+This is the verilog code:
+
+```verilog
+//-- Initial value
+reg q = INI;
+
+always @(posedge clk)
+begin
+ 
+ //-- Priority for rst
+ if (rst == 1'b1)
+   q <=INI;
+   
+ //-- Load input data
+ else if (load == 1'b1)
+   q <= d;
+ 
+end
+```
 
 
 -------
