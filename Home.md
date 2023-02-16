@@ -33,11 +33,11 @@ In this collection you will find **Registers**. Use these blocks in your digital
 
 # Installation in Icestudio  
 
-TODO
+Find **information about collections** and **how to install** them on this link: [Installing the iceK collection in Icestudio](https://github.com/FPGAwars/iceK/wiki#installation-in-icestudio). It was written for the iceK collection as an example. Use the repo of the iceFF collection instead
 
 ### Quick Download:
-
 TODO
+
 
 # Registers
 
