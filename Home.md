@@ -366,7 +366,7 @@ This is the **Index** file:
 
 * **00-Index.ice**:
 
-![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/index-01.png)
+![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/index-01.png)
 
 -------
 [![](https://github.com/FPGAwars/icestudio-wiki/raw/main/Logos/fgpawars-banner.svg)](https://fpgawars.github.io/)
