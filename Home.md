@@ -342,7 +342,11 @@ This is the classic example of displaying a number on the LEDs. Initially, the v
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-24.png)  
 
 
-## Draft
+# Translations
+
+The collection can be translated to any language. Any translation is very welcome!! 😀️ If you want to **translate** it to your **native languaje** please **follow these instructions**: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language). This instructions are for the **iceK** collection, but the translation procedure is the same for any other collection
+
+![](https://github.com/FPGAwars/iceFF/raw/main/wiki/images/translation-01.png)
 
 
 
