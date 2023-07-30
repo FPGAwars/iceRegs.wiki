@@ -33,6 +33,7 @@
 
 In this collection you will find **Registers**. Use these blocks in your digital circuits for opensource FPGAs created with [icestudio](https://icestudio.io/)
 
+TODO: Image
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/intro-01.png)  
 
 # Installation in Icestudio  
@@ -41,11 +42,13 @@ Find **information about collections** and **how to install** them on this link:
 
 ### Quick Download:
 
-* Download the **ZIP file** from the [latest release](https://github.com/FPGAwars/iceRegs/releases) 
-* ...or get the ZIP file with the **latest changes** from the main branch: [iceRegs.zip](https://github.com/FPGAwars/iceRegs/archive/refs/heads/main.zip) 
+* Download the **ZIP file** from the latest release (TODO) 
+* ...or get the ZIP file with the **latest changes** from the main branch: iceSRegs.zip] (TODO)
 
 
-# Registers
+# Shift Registers
+
+## TODO
 
 The Registers **store** N-bits of information during a **period of time**. There are two main flavours: **System Registers** and **standard registers**, with or without **reset input**
 
