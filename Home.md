@@ -10,7 +10,7 @@
     * [Implementation 1: DFFs](#implementation-1-dffs)  
     * [Implementation 2: Verilog](#implementation-2-verilog)  
     * [Example 1: Stream of two values](#example-1-stream-of-two-values)  
-    * [Example 2: Stream of two values](#example-2-stream-of-four-8-bit-values)  
+    * [Example 2: Stream of four 8-bit values](#example-2-stream-of-four-8-bit-values)  
   * [System registers with reset](#system-registers-with-reset)  
     * [Implementation with blocks](#implementation-with-blocks)  
     * [Verilog implementation](#verilog-implementation)  
