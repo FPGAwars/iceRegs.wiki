@@ -103,10 +103,14 @@ This is the verilog code:
 localparam N = 2;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
-  q <= d;
+  qi <= d;
+  
+//-- Connect the register with the
+//-- output
+assign q = qi;
 ```
 
 It is a **generic register** with one parameter: **N**. Just changing this parameter is enough for creating a system register of a different size
