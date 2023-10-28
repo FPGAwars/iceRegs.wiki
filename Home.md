@@ -191,7 +191,7 @@ This is the verilog code:
 localparam N = 2;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
@@ -199,12 +199,16 @@ begin
   //-- Reset: Capture the initial
   //-- value
   if (rst == 1'b1)
-    q <= INI;
+    qi <= INI;
     
   //-- No reset: Capture the input
   else
-    q <= d;
+    qi <= d;
 end
+
+//-- Connect the register with the
+//-- output
+assign q = qi;
 ```
 
 Notice the `N` parameter. This implementation correspond to a **generic system register with reset**. Change this vale to increase/decrease the number of bits
