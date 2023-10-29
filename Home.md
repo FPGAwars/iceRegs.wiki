@@ -272,14 +272,18 @@ This is the verilog code:
 localparam N = 8;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 
   //-- The value is load only if  
   //-- load is 1
   if (load == 1'b1)
-    q <= d;
+    qi <= d;
+  
+//-- Connect the register with the
+//-- output
+assign q = qi;
 ```
 
 ### Example 4: Showing information on the LEDs
