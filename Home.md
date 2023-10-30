@@ -326,24 +326,28 @@ This is the verilog code:
 localparam N = 8;
 
 //-- Initial value
-reg [N-1:0] q = INI;
+reg [N-1:0] qi = INI;
 
 always @(posedge clk)
 begin
 
   //-- Reset has the priority
   if (rst == 1'b1)
-    q <= INI;
+    qi <= INI;
     
   else
     //-- The value is load only if  
     //-- load is 1
     if (load == 1'b1)
-      q <= d;
-
+      qi <= d;
+      
   //-- In any other case the reg
   //-- keeps its value
 end
+
+//-- Connect the register with the
+//-- output
+assign q = qi;
 ```
 
 ### Example 5: Showing information on the LEDs
