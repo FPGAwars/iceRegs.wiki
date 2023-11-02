@@ -388,7 +388,7 @@ This is the result:
 
 ![](https://github.com/FPGAwars/iceRegs/blob/main/wiki/images/generation-01.png)  
 
-If you need to modify the register, open the corresponding template with Icestudio, edit the component and save it. For example, you can update the verilog code
+If you need to modify the registers, open the corresponding template with Icestudio, edit the component (typically changing its verilog code) and save it
 
 Then, you should generate the new registers with the corresponding script
 
