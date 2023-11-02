@@ -368,12 +368,12 @@ The circuits used for testing all que components of this collection can be found
 All the component of this collection have been created from templates by **python scripts**
 Each family of registers has its on **Template** and **Generation script**:
 
-|                             | Block identifier | Template                  | Python Script             |
-|-----------------------------|------------------|---------------------------|---------------------------|
-| System registers            | `Sys-reg`        | `Template-Sys-reg.ice`    | `generate-sys-reg.py`     |
-| System registers with reset | `Sys-reg-rst`    | `Template-Sys-reg-rst.ice | `generate-sys-reg-rst.py` |
-| Register                    | `Reg`            | `Template-Reg.ice`        | `generate-reg.py`         |
-| Register with reset         | `Reg-rst`        | `Template-Reg-rst.ice`    | `generate-reg-rst.py`     |
+|                             | Block identifier | Template                   | Python Script             |
+|-----------------------------|------------------|----------------------------|---------------------------|
+| System registers            | `Sys-reg`        | `Template-Sys-reg.ice`     | `generate-sys-reg.py`     |
+| System registers with reset | `Sys-reg-rst`    | `Template-Sys-reg-rst.ice` | `generate-sys-reg-rst.py` |
+| Register                    | `Reg`            | `Template-Reg.ice`         | `generate-reg.py`         |
+| Register with reset         | `Reg-rst`        | `Template-Reg-rst.ice`     | `generate-reg-rst.py`     |
 
 # Translations
 
