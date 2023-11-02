@@ -365,6 +365,14 @@ The circuits used for testing all que components of this collection can be found
 
 # Generation scripts
 
+All the component of this collection have been created from templates by **python scripts**
+Each family of registers has its on **Template** and **Generation script**:
+* **System registers**: 
+  * **Block identifier**: `Sys-reg`
+  * **Template**: `Template-Sys-reg.ice`
+  * **Python script: `generate-sys-reg-py`
+
+ 
 TODO
 
 # Translations
