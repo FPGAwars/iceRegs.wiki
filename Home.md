@@ -362,6 +362,10 @@ This is the classic example of displaying a number on the LEDs. Initially, the v
 The circuits used for testing all que components of this collection can be found on this collection:
 * [IceRegs-TB](https://github.com/FPGAwars/iceRegs-TB): Testbenches for the Registers. It is intended for developers, not for final users
 
+# Generation scripts
+
+TODO
+
 # Translations
 
 The collection can be translated to any language. Any translation is very welcome!! 😀️ If you want to **translate** it to your **native languaje** please **follow these instructions**: [Translating the collection into your language](https://github.com/FPGAwars/iceK/wiki/Translating-the-collection-into-your-language). This instructions are for the **iceK** collection, but the translation procedure is the same for any other collection
