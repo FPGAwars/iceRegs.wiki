@@ -356,6 +356,10 @@ This is the classic example of displaying a number on the LEDs. Initially, the v
 
 ![](https://github.com/FPGAwars/iceRegs/raw/main/wiki/images/regs-24.png)  
 
+# TestBenches
+
+The circuits used for testing all que components of this collection can be found on this collection:
+* [IceRegs-TB](https://github.com/FPGAwars/iceRegs-TB): Testbenches for the Registers. It is intended for developers, not for final users
 
 # Translations
 
