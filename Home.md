@@ -379,7 +379,7 @@ In this example it is shown how the **System registers** from **2** to **32 bits
 
 This is the command line that should be executed within the `Template` folder:
 
-```
+```bash
 obijuan@Hoth:~/Develop/Icestudio-collections/iceRegs/Templates
 $ python3 generate-sys-reg.py
 ```
