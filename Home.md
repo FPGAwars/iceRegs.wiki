@@ -372,8 +372,21 @@ Each family of registers has its on **Template** and **Generation script**:
 |-----------------------------|------------------|----------------------------|---------------------------|
 | System registers            | `Sys-reg`        | `Template-Sys-reg.ice`     | `generate-sys-reg.py`     |
 | System registers with reset | `Sys-reg-rst`    | `Template-Sys-reg-rst.ice` | `generate-sys-reg-rst.py` |
-| Register                    | `Reg`            | `Template-Reg.ice`         | `generate-reg.py`         |
-| Register with reset         | `Reg-rst`        | `Template-Reg-rst.ice`     | `generate-reg-rst.py`     |
+| Registers                   | `Reg`            | `Template-Reg.ice`         | `generate-reg.py`         |
+| Registers with reset        | `Reg-rst`        | `Template-Reg-rst.ice`     | `generate-reg-rst.py`     |
+
+In this example it is shown how the **System registers** from **2** to **32 bits** are created from the template
+
+This is the command line that should be executed within the `Template` folder:
+
+```
+obijuan@Hoth:~/Develop/Icestudio-collections/iceRegs/Templates
+$ python3 generate-sys-reg.py
+```
+
+This is the result:
+
+![](https://github.com/FPGAwars/iceRegs/blob/main/wiki/images/generation-01.png)  
 
 # Translations
 
