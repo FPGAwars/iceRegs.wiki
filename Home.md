@@ -375,7 +375,6 @@ The **Organization of this collections** is exactly the same than all the other 
 * `blocks`: This is were the **icestudio blocks** are located, with all the elements of the collection, organized by subfolders
 * `examples`: Circuit examples ready to use in Icestudio. Inside this examples there are some **special elements**:
   * `00-Index.ice`:  Collection **index**. Here you will see some of the more important blocks that the collection contains
-  * `TESTs`: This is used by the **collection developer** for testing the different blocks. Everytime a block is added, it should be tested somehow. That tests are in that folder. This is not likely for the standar user, so you can skip it
 * `icons`: Here you will find the **SVG files** for the **icons** used in the collection blocks. You can edit them or create new icons from them  
   * `block+icon`: Some of the **blocks in SVG**, for using them in your **documentations**. These are some examples:
 * `locale`: Folder with the English texts and their translation into other languages
