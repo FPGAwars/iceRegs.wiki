@@ -370,7 +370,7 @@ Each family of registers has its on **Template** and **Generation script**:
 * **System registers**: 
   * **Block identifier**: `Sys-reg`
   * **Template**: `Template-Sys-reg.ice`
-  * **Python script: `generate-sys-reg-py`
+  * **Python script**: `generate-sys-reg-py`
 
  
 TODO
